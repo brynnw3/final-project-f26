@@ -483,6 +483,7 @@ body.dark-mode .field label {
 body.dark-mode p,
 body.dark-mode .nav-links a,
 body.dark-mode .game-info p,
+body.dark-mode .page-info p,
 body.dark-mode .site-footer,
 body.dark-mode .explore-card {
     color: #D0DFEB;

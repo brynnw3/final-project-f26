@@ -50,8 +50,10 @@
             </div>
 
             <div class="info-image">
-                <img src="images/game-collection.gif"
-                    alt="A collection of colorful game puzzles and pieces">
+                <picture>
+                    <source srcset="images/game-collection-dark.jpeg" media="(prefers-reduced-motion: reduce)">
+                    <img src="images/game-collection.gif" alt="A collection of colorful game puzzles and pieces">
+                </picture>
             </div>
         </section>
 
@@ -68,7 +70,6 @@
 
             <div class="category-grid">
                 <article class="category-card">
-                    <span class="category-icon" aria-hidden="true">☁</span>
                     <h3>Relax and Unwind</h3>
                     <p>
                         Enjoy peaceful games that let you slow down
@@ -78,7 +79,6 @@
                 </article>
 
                 <article class="category-card">
-                    <span class="category-icon" aria-hidden="true">✧</span>
                     <h3>Challenge Your Mind</h3>
                     <p>
                         Try puzzles, word games, and activities
@@ -88,7 +88,6 @@
                 </article>
 
                 <article class="category-card">
-                    <span class="category-icon" aria-hidden="true">♡</span>
                     <h3>Play for Fun</h3>
                     <p>
                         Find entertaining games to enjoy on your
@@ -128,88 +127,78 @@
             </div>
         </section>
 
-        <section class="section suggestion-section">
-            <div class="section-heading">
-                <p class="eyebrow">SHARE YOUR FAVORITES</p>
-                <h2>Have a game recommendation?</h2>
-                <p>
-                    I'd love to discover new games! Share one of
-                    your favorites below.
-                </p>
-            </div>
-
             
-<section class="section suggestion-section">
-    <div class="section-heading">
-        <p class="eyebrow">SHARE YOUR FAVORITES</p>
-        <h2>Have a game recommendation?</h2>
-        <p>
-            I'd love to discover new games! Share one of your
-            favorites below.
-        </p>
-        <p>Fields marked (required) must be completed.</p>
-    </div>
+    <section class="section suggestion-section">
+        <div class="section-heading">
+            <p class="eyebrow">SHARE YOUR FAVORITES</p>
+            <h2>Have a game recommendation?</h2>
+            <p>
+                I'd love to discover new games! Share one of your
+                favorites below.
+            </p>
+            <p>Fields marked (required) must be completed.</p>
+        </div>
 
-    <div class="form-card">
-        <form
-            action="https://formspree.io/f/xoewvzza"
-            method="POST"
-            id="suggestion-form"
-        >
-            <input type="hidden" name="_subject"
-                value="New Game Recommendation">
+        <div class="form-card">
+            <form
+                action="https://formspree.io/f/xoewvzza"
+                method="POST"
+                id="suggestion-form"
+            >
+                <input type="hidden" name="_subject"
+                    value="New Game Recommendation">
 
-            <div class="form-grid">
+                <div class="form-grid">
 
-                <div class="field">
-                    <label for="game-name">
-                        Game name (required)
-                    </label>
-                    <input
-                        type="text"
-                        id="game-name"
-                        name="game-name"
-                        placeholder="Enter a game name"
-                        minlength="2"
-                        required
-                    >
+                    <div class="field">
+                        <label for="game-name">
+                            Game name (required)
+                        </label>
+                        <input
+                            type="text"
+                            id="game-name"
+                            name="game-name"
+                            placeholder="Enter a game name"
+                            minlength="2"
+                            required
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="game-type">
+                            Game category (required)
+                        </label>
+                        <select id="game-type" name="game-type" required>
+                            <option value="">Choose a category</option>
+                            <option value="Mobile">Mobile</option>
+                            <option value="Computer">Computer</option>
+                            <option value="Physical">Physical</option>
+                        </select>
+                    </div>
+
+                    <div class="field full-width">
+                        <label for="game-reason">
+                            Why do you recommend it? (required)
+                        </label>
+                        <textarea
+                            id="game-reason"
+                            name="game-reason"
+                            rows="5"
+                            minlength="5"
+                            placeholder="Tell me what makes it fun..."
+                            required
+                        ></textarea>
+                    </div>
+
                 </div>
 
-                <div class="field">
-                    <label for="game-type">
-                        Game category (required)
-                    </label>
-                    <select id="game-type" name="game-type" required>
-                        <option value="">Choose a category</option>
-                        <option value="Mobile">Mobile</option>
-                        <option value="Computer">Computer</option>
-                        <option value="Physical">Physical</option>
-                    </select>
-                </div>
-
-                <div class="field full-width">
-                    <label for="game-reason">
-                        Why do you recommend it? (required)
-                    </label>
-                    <textarea
-                        id="game-reason"
-                        name="game-reason"
-                        rows="5"
-                        minlength="5"
-                        placeholder="Tell me what makes it fun..."
-                        required
-                    ></textarea>
-                </div>
-
-            </div>
-
-            <button type="submit" class="button">
-                Submit Recommendation
-            </button>
-        </form>
-    </div>
-    </section>
-</main>
+                <button type="submit" class="button">
+                    Submit Recommendation
+                </button>
+            </form>
+        </div>
+        </section>
+    </main>
 
     <footer class="site-footer">
         <p>Solo Game Exploration | Find something fun to play.</p>
