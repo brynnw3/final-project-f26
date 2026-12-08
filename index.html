@@ -1,20 +1,221 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore relaxing, challenging, and fun games.">
     <link rel="stylesheet" href="css/html5reset.css">
     <link rel="stylesheet" href="css/style.css">
-    <title>Mobile Games | Game Exploration</title>
+    <title>Solo Game Exploration</title>
 </head>
+
 <body>
-    <ul>
-        <li>Block Jam 3D</li>
-        <li>Goods Sorting</li>
-        <li>Unpacking</li>
-        <li>Sneaky Sasquatch</li>
-        <li>Fun Run 3</li>
-        <li>I Love Hue</li>
-    </ul>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="logo" href="index.html">Solo Game Exploration</a>
+
+            <div class="nav-links">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="mobile.html">Mobile Games</a>
+                <a href="computer.html">Computer Games</a>
+                <button id="theme-toggle" type="button"
+                    aria-label="Switch to dark mode">
+                    Dark Mode
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="info">
+            <div class="info-content">
+                <p class="eyebrow">FIND YOUR NEXT FAVORITE GAME</p>
+                <h1>A little fun goes a long way.</h1>
+                <p>
+                    Whether you want to relax, challenge your brain,
+                    or compete with friends, there is a game for you.
+                    Explore some of my favorite games and find
+                    something new to play.
+                </p>
+
+                <div class="info-buttons">
+                    <a href="mobile.html" class="button">Explore Games</a>
+                    <a href="#about" class="button button-outline">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+
+            <div class="info-image">
+                <img src="images/game-collection.jpg"
+                    alt="A collection of colorful game puzzles and pieces">
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">ABOUT THE PROJECT</p>
+                <h2>There is a game for every mood.</h2>
+                <p>
+                    I created this space to share games that I enjoy
+                    and introduce people to new ways to spend their
+                    free time.
+                </p>
+            </div>
+
+            <div class="category-grid">
+                <article class="category-card">
+                    <span class="category-icon" aria-hidden="true">☁</span>
+                    <h3>Relax and Unwind</h3>
+                    <p>
+                        Enjoy peaceful games that let you slow down
+                        and take a break.
+                    </p>
+                    <a href="mobile.html">Explore relaxing games</a>
+                </article>
+
+                <article class="category-card">
+                    <span class="category-icon" aria-hidden="true">✧</span>
+                    <h3>Challenge Your Mind</h3>
+                    <p>
+                        Try puzzles, word games, and activities
+                        that keep your brain active.
+                    </p>
+                    <a href="computer.html">Explore puzzles</a>
+                </article>
+
+                <article class="category-card">
+                    <span class="category-icon" aria-hidden="true">♡</span>
+                    <h3>Play for Fun</h3>
+                    <p>
+                        Find entertaining games to enjoy on your
+                        own or with friends.
+                    </p>
+                    <a href="mobile.html">Find something fun</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="section featured-section">
+            <div class="section-heading">
+                <p class="eyebrow">EXPLORE</p>
+                <h2>Where would you like to start?</h2>
+            </div>
+
+            <div class="explore-grid">
+                <a href="mobile.html" class="explore-card">
+                    <img src="images/mobile-games.jpg"
+                        alt="A mobile phone displaying a game">
+                    <div>
+                        <h3>Mobile Games</h3>
+                        <p>Games to enjoy wherever you go.</p>
+                        <span>Explore mobile games →</span>
+                    </div>
+                </a>
+
+                <a href="computer.html" class="explore-card">
+                    <img src="images/computer-games.jpg"
+                        alt="A computer displaying a puzzle game">
+                    <div>
+                        <h3>Computer Games</h3>
+                        <p>Browser games, puzzles, and challenges.</p>
+                        <span>Explore computer games →</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="section suggestion-section">
+            <div class="section-heading">
+                <p class="eyebrow">SHARE YOUR FAVORITES</p>
+                <h2>Have a game recommendation?</h2>
+                <p>
+                    I'd love to discover new games! Share one of
+                    your favorites below.
+                </p>
+            </div>
+
+            
+<section class="section suggestion-section">
+    <div class="section-heading">
+        <p class="eyebrow">SHARE YOUR FAVORITES</p>
+        <h2>Have a game recommendation?</h2>
+        <p>
+            I'd love to discover new games! Share one of your
+            favorites below.
+        </p>
+        <p>Fields marked (required) must be completed.</p>
+    </div>
+
+    <div class="form-card">
+        <form
+            action="https://formspree.io/f/xoewvzza"
+            method="POST"
+            id="suggestion-form"
+        >
+            <input type="hidden" name="_subject"
+                value="New Game Recommendation">
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label for="game-name">
+                        Game name (required)
+                    </label>
+                    <input
+                        type="text"
+                        id="game-name"
+                        name="game-name"
+                        placeholder="Enter a game name"
+                        minlength="2"
+                        required
+                    >
+                </div>
+
+                <div class="field">
+                    <label for="game-type">
+                        Game category (required)
+                    </label>
+                    <select id="game-type" name="game-type" required>
+                        <option value="">Choose a category</option>
+                        <option value="Mobile">Mobile</option>
+                        <option value="Computer">Computer</option>
+                        <option value="Physical">Physical</option>
+                    </select>
+                </div>
+
+                <div class="field full-width">
+                    <label for="game-reason">
+                        Why do you recommend it? (required)
+                    </label>
+                    <textarea
+                        id="game-reason"
+                        name="game-reason"
+                        rows="5"
+                        minlength="5"
+                        placeholder="Tell me what makes it fun..."
+                        required
+                    ></textarea>
+                </div>
+
+            </div>
+
+            <button type="submit" class="button">
+                Submit Recommendation
+            </button>
+        </form>
+    </div>
+    </section>
+</main>
+
+    <footer class="site-footer">
+        <p>Solo Game Exploration | Find something fun to play.</p>
+        <a href="index.html">Back to top</a>
+    </footer>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
